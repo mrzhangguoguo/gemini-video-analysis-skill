@@ -1,0 +1,12 @@
+.DS_Store
+reports/
+downloads/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.srt
+*.vtt
+*.tsv
+*.env
+*.log
